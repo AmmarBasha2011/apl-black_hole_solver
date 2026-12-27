@@ -1,0 +1,20 @@
+{
+  "name": "black_hole_solver",
+  "package": "black-hole-solver",
+  "version": "1.0.0",
+  "title": "مكتبة black_hole_solver للغة APL",
+  "description": "مكتبة black_hole_solver للغة APL. كلمات عربية للغة APL تلف حزمة black_hole_solver.",
+  "entry": "black_hole_solver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "black-hole-solver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "black_hole_solver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-black_hole_solver"
+}
