@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة black_hole_solver للغة APL
 
 مكتبة black_hole_solver للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `black_hole_solver`.
